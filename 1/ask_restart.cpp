@@ -1,14 +1,14 @@
 #include<stdio.h>
 
-int ask_restart() {   //1: Àç½ÃÀÛ, 2: Á¾·á ¹İÈ¯
+int ask_restart() {   //1: ì¬ì‹œì‘, 2: ì¢…ë£Œ ë°˜í™˜
 	int re;
 
 	do {
-		printf("°ÔÀÓÀ» ´Ù½Ã ÁøÇàÇÏ½Ã°Ú½À´Ï±î?(1. Yes, 2. No): ");
+		printf("ê²Œì„ì„ ë‹¤ì‹œ ì§„í–‰í•˜ì‹œê² ìŠµë‹ˆê¹Œ?(1. Yes, 2. No): ");
 		scanf_s("%d", &re);
 
 		if (re != 1 && re != 2) {
-			printf("1 È¤Àº 2¸¦ ÀÔ·ÂÇÏ½Ã¿À.\n\n");
+			printf("1 í˜¹ì€ 2ë¥¼ ì…ë ¥í•˜ì‹œì˜¤.\n\n");
 		}
 		else {
 			return re;
