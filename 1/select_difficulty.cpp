@@ -1,13 +1,13 @@
 #include<stdio.h>
 
-int select_difficulty() {   //1: Easy, 2: Normal, 3: Hard ¹İÈ¯
+int select_difficulty() {   //1: Easy, 2: Normal, 3: Hard ë°˜í™˜
 	int diff;
 
 	do {
-		printf("³­ÀÌµµ¸¦ ÀÔ·ÂÇÏ½Ã¿À(1. Easy, 2. Normal, 3. Hard): ");
+		printf("ë‚œì´ë„ë¥¼ ì…ë ¥í•˜ì‹œì˜¤(1. Easy, 2. Normal, 3. Hard): ");
 		scanf_s("%d", &diff);
 		if (diff < 1 || diff > 3) {
-			printf("1~3 Áß¿¡¼­ ÀÔ·ÂÇÏ½Ã¿À.\n\n");
+			printf("1~3 ì¤‘ì—ì„œ ì…ë ¥í•˜ì‹œì˜¤.\n\n");
 		}
 		else {
 			return diff;
